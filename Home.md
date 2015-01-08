@@ -15,18 +15,6 @@
 8. World Layout: The player should begin in the least desirable location, moving towards the endgoal, where the surroundings become more appealing over time.  Hazards and enemies are introduced piecemeal and safely so the player can learn what they are before they become truly dangerous.
 9. Score: points given for enemies killed, collectables found.  Points and glow-rings can be used as currency for unlocking levels or avatars.
 
-## Baddies
-1. beetle
-2. slime
-3. centipede
-4. rat
-5. spiders (different kinds)
-
-###Bosses
-1. frog
-2. bird
-3. cat
-
 ##Traps/Hazards
 1. sewer water
 2. wall weapons/projectile
