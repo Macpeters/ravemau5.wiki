@@ -15,14 +15,6 @@
 8. World Layout: The player should begin in the least desirable location, moving towards the endgoal, where the surroundings become more appealing over time.  Hazards and enemies are introduced piecemeal and safely so the player can learn what they are before they become truly dangerous.
 9. Score: points given for enemies killed, collectables found.  Points and glow-rings can be used as currency for unlocking levels or avatars.
 
-##Themes
-1. sewer
-2. parlour
-3. ice
-4. grass/meadow
-5. disco
-6. 8bit sound visualizer
-
 ##Movement Aids/Interactables
 1. moving platforms (on visible track)
 2. ice
