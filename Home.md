@@ -50,17 +50,6 @@
 5. blacklight (turn on using glow moth, time to destroy, one time use) - hidden area to collect glowRings
 6. door: represents the end of the level
 
-##Sound
-###SFX
-1. collection sfx
-2. button click sfx
-3. jump on enemy sfx
-4. get hurt sfx
-###Songs
-1. boss music
-2. menu music
-3. level music
-
 ##Usability
 1. map/level select
 2. save points
