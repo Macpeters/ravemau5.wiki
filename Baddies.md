@@ -1,8 +1,8 @@
-### LITE
+## LITE
 1. beetle
 2. slime
 
-### PRO
+## PRO
 _(introduces per world/level)_
 
 * beetle
