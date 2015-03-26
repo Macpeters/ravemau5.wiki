@@ -1,5 +1,9 @@
-(introduces per world/level)
+### LITE
+1. beetle
+2. slime
 
+### PRO
+_(introduces per world/level)_
 1. beetle
 2. slime
 3. centipede
