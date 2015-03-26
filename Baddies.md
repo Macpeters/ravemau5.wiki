@@ -4,11 +4,12 @@
 
 ### PRO
 _(introduces per world/level)_
-1. beetle
-2. slime
-3. centipede
-4. rat
-5. spiders (different kinds)
+
+* beetle
+* slime
+* centipede
+* rat
+* spiders (different kinds)
 
 ###Bosses
 1. frog
