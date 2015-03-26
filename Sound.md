@@ -7,4 +7,4 @@
 ###Songs
 1. boss music
 2. menu music
-3. level music
+3. separate music for each level
