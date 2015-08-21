@@ -6,7 +6,6 @@
     * download ios developer certificate, click to install
     * In Xcode, preferences, accounts, view details, click refresh
     * in keychain/certificates, click each certificate to show key, right click, info, allow all applications
-   
 
 3. Allow Remote login
   * System Preferences, sharing, remote login, all users
@@ -14,3 +13,13 @@
 4. Setup GameMaker / Mac connection
     * In preferences, mac osx fill in IP, username, and password for mac.  Check Mac Connection.  Should be OK.
     *  Global game Settings, ios, refresh from mac
+
+5. Setup Hardware
+    * mac should be on and awake
+    * ithing should be plugged and unlocked
+
+
+**Troubleshooting:**
+    * Xcode accounts, details shows Missing private key (delete existing identities (keychain, keys) then in xcode, preferences, accounts, view details, click refresh
+   
+
