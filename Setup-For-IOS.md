@@ -21,5 +21,6 @@
 
 **Troubleshooting:**
     * Xcode accounts, details shows Missing private key (delete existing identities (keychain, keys) then in xcode, preferences, accounts, view details, click refresh
+    * Failed to connect (buttonPressed) outlet from (AppDelegate) to (NSButton): missing setter or instance variable: delete invalid certificates
    
 
