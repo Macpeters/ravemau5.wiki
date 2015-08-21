@@ -30,4 +30,5 @@
 * CodeSign error: code signing is required for product type 'Application', No matching provisioning profiles found for the devices: ipad
      * Check that the devices is registered on apple developers (udid in itunes, summary, click on serial number)
      * in Xcode, click app name (where it says 2 targets, IOS SDK 8.4) and check the first box, the team dropdown should not have an error.  Click that and fix, revoke and request, fix issue until it goes black.  Select a team (myself)
+     * reset the device provisioning profile: from Xcode, window devices, delete the profile.  In apple developers site, re add the device
 
