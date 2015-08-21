@@ -2,7 +2,7 @@
 1. Install Xcode
 
 2. Certification
-    * keychain access - certificate assistant - request a certificate from a certificate authority
+    * keychain access - certificate assistant - request a certificate from a certificate authority.  Use the default options.  You get a yellow self-signed certificate
     * download ios developer certificate, click to install
     * In Xcode, preferences, accounts, view details, click refresh
     * in keychain/certificates, click each certificate to show key, right click, info, allow all applications
@@ -21,6 +21,10 @@
 
 **Troubleshooting:**
     * Xcode accounts, details shows Missing private key (delete existing identities (keychain, keys) then in xcode, preferences, accounts, view details, click refresh
-    * Failed to connect (buttonPressed) outlet from (AppDelegate) to (NSButton): missing setter or instance variable: delete invalid certificates
-   
+    * Failed to connect (buttonPressed) outlet from (AppDelegate) to (NSButton): 
+        * missing setter or instance variable: delete invalid certificates
+        * ensure valid provisioning profiles are selected under global game settings, ios, provisioning
+    * CodeSign error: code signing is required for product type 'Application', No matching provisioning profiles found for the devices: ipad
+        * Check that the devices is registered on apple developers (udid in itunes, summary, click on serial number)
+        * in Xcode, click app name (where it says 2 targets, IOS SDK 8.4) and check the first box, the team dropdown should not have an error.  Click that and fix, revoke and request, fix issue until it goes black.
 
