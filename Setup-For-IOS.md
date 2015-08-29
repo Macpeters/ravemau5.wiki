@@ -33,3 +33,8 @@
      * reset the device provisioning profile: from Xcode, window devices, delete the profile.  In apple developers site, re add the device
      * Re create the profile: In apple developers, under provisioning profiles > development, click + sign, select ios app type, app id, all the devices, add relevant and descriptive name, continue.  Download, refresh xcode, profit.
 
+## Submitting To App Store
+* click xarchive to open in xcode
+* chose the new one from the list (will be at the top) and validate/submit to app store
+* if error: "Redundant binary upload.  There already exists a binary upload with version ...", change version number in gamemaker, build again, and repeat
+
