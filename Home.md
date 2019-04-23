@@ -1,6 +1,6 @@
 #RaveMowFive
 
-### [Summary](https://github.com/Macpeters/ravemau5/wiki/Summary/_edit)
+### [Summary](https://github.com/Macpeters/ravemau5/wiki/Summary)
 
 ### [Themes](https://github.com/Macpeters/ravemau5/wiki/Themes)
 
